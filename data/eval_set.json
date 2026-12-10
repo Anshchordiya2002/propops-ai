@@ -1,0 +1,362 @@
+[
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "gas",
+    "body": "strong smell of gas in the hallway",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "boiler",
+    "body": "i can smell gas near the boiler",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "co alarm",
+    "body": "the carbon monoxide alarm keeps going off",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "kitchen",
+    "body": "kitchen is filling with water",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "pipe",
+    "body": "burst pipe in the airing cupboard, water everywhere",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "bathroom",
+    "body": "water is coming through onto the light fitting",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "electrics",
+    "body": "the socket in the bedroom is sparking",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "door",
+    "body": "back door will not lock at all",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "ceiling",
+    "body": "the ceiling has collapsed in the hall",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "heating",
+    "body": "no heating and no hot water, we have a newborn in the flat",
+    "expected_category": "repair",
+    "expected_urgency": "emergency"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "unacceptable",
+    "body": "this is the fourth time i have asked about the damp and nobody has replied, i am fed up",
+    "expected_category": "complaint",
+    "expected_urgency": "high"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "ignored",
+    "body": "no one has come back to me in two weeks, this is appalling service",
+    "expected_category": "complaint",
+    "expected_urgency": "high"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "disappointed",
+    "body": "im disappointed with how this has been handled",
+    "expected_category": "complaint",
+    "expected_urgency": "high"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "still waiting",
+    "body": "third time asking for someone to look at the mould",
+    "expected_category": "complaint",
+    "expected_urgency": "high"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "complaint about contractor",
+    "body": "the contractor did not turn up and nobody told me",
+    "expected_category": "complaint",
+    "expected_urgency": "high"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "poor service",
+    "body": "i have had no updates at all and its unacceptable",
+    "expected_category": "complaint",
+    "expected_urgency": "high"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "tap",
+    "body": "the cold tap is dripping, been like it a week",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "radiator",
+    "body": "one radiator is not heating up properly",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "window",
+    "body": "the window handle in the back bedroom has come loose",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "door handle",
+    "body": "internal door handle has fallen off",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "mould",
+    "body": "there is a small patch of mould in the bathroom corner",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "DISASTER",
+    "body": "absolute disaster, the shower pressure is terrible and it is ruining my mornings",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "urgent!!!",
+    "body": "URGENT the bathroom light bulb has gone and i cannot see",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "fence",
+    "body": "the back fence panel has blown down in the wind",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "extractor",
+    "body": "the extractor fan in the kitchen is very noisy",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "rent",
+    "body": "can you confirm you received this months rent",
+    "expected_category": "rent_payment",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "arrears",
+    "body": "i think my account shows arrears but i have paid",
+    "expected_category": "rent_payment",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "standing order",
+    "body": "i need to change my standing order date",
+    "expected_category": "rent_payment",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "deposit",
+    "body": "when will my deposit be returned",
+    "expected_category": "rent_payment",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "invoice",
+    "body": "can i get an invoice for last months payment",
+    "expected_category": "rent_payment",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "refund",
+    "body": "i have overpaid by one month, can that be refunded",
+    "expected_category": "rent_payment",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "viewing",
+    "body": "can i book a viewing for the two bed this weekend",
+    "expected_category": "viewing",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "appointment",
+    "body": "is there an appointment free on saturday to see the flat",
+    "expected_category": "viewing",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "move in",
+    "body": "what date can i move in if i accept",
+    "expected_category": "viewing",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "visit",
+    "body": "i would like to visit the property before deciding",
+    "expected_category": "viewing",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "bins",
+    "body": "who empties the communal bins",
+    "expected_category": "other",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "parking",
+    "body": "how do i apply for a parking permit",
+    "expected_category": "other",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "post",
+    "body": "the post box key does not fit",
+    "expected_category": "other",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "neighbour",
+    "body": "my neighbour plays music late, who do i report that to",
+    "expected_category": "other",
+    "expected_urgency": "normal"
+  },
+  {
+    "tenant_name": "Test Tenant",
+    "tenant_email": "t@example.com",
+    "property_address": "1 Test Road",
+    "subject": "no gas smell",
+    "body": "the boiler made an odd noise, there is no gas smell at all",
+    "expected_category": "repair",
+    "expected_urgency": "normal"
+  }
+]

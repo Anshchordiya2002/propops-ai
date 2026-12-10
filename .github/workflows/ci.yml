@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      # No secrets are configured for this job on purpose. The offline rules engine
+      # means the full suite passes without an API key, so CI costs nothing and
+      # cannot be broken by a provider outage.
+      - run: pytest -q
+      - run: python -m propops.evaluate --provider rules

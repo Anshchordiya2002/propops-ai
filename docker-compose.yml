@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [.env]
+    environment:
+      DATABASE_URL: sqlite:////data/propops.db
+    volumes: ["propops-data:/data"]
+
+volumes:
+  propops-data:

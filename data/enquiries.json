@@ -1,0 +1,107 @@
+[
+  {
+    "tenant_name": "Dawn Reilly",
+    "tenant_email": "dawn.reilly@example.com",
+    "property_address": "14 Mardyke Court, Rainham",
+    "subject": "smell of gas",
+    "body": "theres a really strong smell of gas in the kitchen since this morning. ive opened the windows but its still there. what do i do"
+  },
+  {
+    "tenant_name": "Marek Kowalski",
+    "tenant_email": "m.kowalski@example.com",
+    "property_address": "Flat 3, 88 Lodge Avenue, Dagenham",
+    "subject": "water everywhere",
+    "body": "pipe under the sink has burst and water is pouring out, the kitchen floor is flooded and its going into the hallway. please help"
+  },
+  {
+    "tenant_name": "Sandra Oyelaran",
+    "tenant_email": "s.oyelaran@example.com",
+    "property_address": "22 Cherry Tree Lane, Hornchurch",
+    "subject": "front door",
+    "body": "the lock on the front door has broken and i cant lock it. im on my own here and dont feel safe tonight"
+  },
+  {
+    "tenant_name": "Tom Brand",
+    "tenant_email": "tom.brand@example.com",
+    "property_address": "5 Willow Rise, Upminster",
+    "subject": "dripping tap",
+    "body": "the cold tap in the bathroom has been dripping for about a week. not urgent but it would be good to get it sorted"
+  },
+  {
+    "tenant_name": "Aisha Nawaz",
+    "tenant_email": "a.nawaz@example.com",
+    "property_address": "Flat 12, Beckton Heights",
+    "subject": "radiator not working",
+    "body": "two of the radiators in the living room arent getting hot, the rest of the flat is fine"
+  },
+  {
+    "tenant_name": "Peter Hollis",
+    "tenant_email": "p.hollis@example.com",
+    "property_address": "9 Fen Street, Barking",
+    "subject": "rent query",
+    "body": "can you confirm you received my rent on the 1st? my bank shows it left but i havent had a receipt"
+  },
+  {
+    "tenant_name": "Grace Mbeki",
+    "tenant_email": "g.mbeki@example.com",
+    "property_address": "41 Osborne Road, Romford",
+    "subject": "deposit",
+    "body": "im moving out at the end of the month, how long does the deposit take to come back and what gets deducted"
+  },
+  {
+    "tenant_name": "Liam Fletcher",
+    "tenant_email": "liam.f@example.com",
+    "property_address": "Flat 7, Quay Point, Rainham",
+    "subject": "viewing",
+    "body": "saw the two bed on your website, are there any viewings this weekend? im free saturday morning"
+  },
+  {
+    "tenant_name": "Ruth Carmichael",
+    "tenant_email": "r.carmichael@example.com",
+    "property_address": "3 Prospect Close, Hornchurch",
+    "subject": "THIRD TIME ASKING",
+    "body": "this is the third time i have emailed about the mould in the bedroom and nobody has come back to me. its on the wall behind the bed and my son has asthma. im getting fed up"
+  },
+  {
+    "tenant_name": "Dan Osei",
+    "tenant_email": "d.osei@example.com",
+    "property_address": "17 Marsh Way, Rainham",
+    "subject": "no hot water, baby in the flat",
+    "body": "boiler is dead, no heating or hot water since last night. we have a 4 month old baby here and the flat is freezing"
+  },
+  {
+    "tenant_name": "Elena Petrova",
+    "tenant_email": "e.petrova@example.com",
+    "property_address": "Flat 2, 60 Hainault Street",
+    "subject": "light fitting",
+    "body": "there is water coming through the ceiling right onto the light fitting in the bathroom, it was dripping onto the bulb"
+  },
+  {
+    "tenant_name": "Joe Whitmore",
+    "tenant_email": "j.whitmore@example.com",
+    "property_address": "28 Elm Park Avenue",
+    "subject": "bins",
+    "body": "who is responsible for the communal bins, they havent been emptied for two weeks and its starting to smell"
+  },
+  {
+    "tenant_name": "Nadia Hassan",
+    "tenant_email": "n.hassan@example.com",
+    "property_address": "Flat 9, Thames View",
+    "subject": "no gas smell just checking",
+    "body": "the boiler made a loud noise this morning. theres no gas smell or anything, it just sounded odd. should someone look at it"
+  },
+  {
+    "tenant_name": "Colin Baxter",
+    "tenant_email": "c.baxter@example.com",
+    "property_address": "11 Rush Green Road, Romford",
+    "subject": "ceiling",
+    "body": "part of the ceiling in the back bedroom has come down overnight, theres plaster all over the floor"
+  },
+  {
+    "tenant_name": "Priya Raman",
+    "tenant_email": "p.raman@example.com",
+    "property_address": "Flat 5, Dagenham Dock",
+    "subject": "parking permit",
+    "body": "how do i apply for a second parking permit, my partner has just moved in"
+  }
+]
