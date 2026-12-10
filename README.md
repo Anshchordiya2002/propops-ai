@@ -8,7 +8,7 @@ one metric that matters: whether it ever misses an emergency.**
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688)
 ![MCP](https://img.shields.io/badge/MCP-agent%20tools-7C3AED)
 ![Tests](https://img.shields.io/badge/tests-43%20passing-brightgreen)
-![Emergency recall](https://img.shields.io/badge/emergency%20recall-100%-brightgreen)
+![Emergency recall](https://img.shields.io/badge/emergency%20recall-100%25-brightgreen)
 ![Offline](https://img.shields.io/badge/runs%20with-no%20API%20key-lightgrey)
 
 ## Why I built it
